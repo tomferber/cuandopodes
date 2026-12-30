@@ -19,7 +19,7 @@ TypeScript and Next.js, and must be able to read and explain every line in an in
 
 ## Commands
 
-These do not exist until the project setup pull request is merged. Keep this list true.
+The Prisma commands do not exist until the database pull request is merged. Keep this list true.
 
 | Command | What it does |
 | --- | --- |
